@@ -90,7 +90,7 @@ RSS 2027 replaces the traditional single-deadline submission and rebuttal proces
 
 ## Signed Reviews
 
-Reviewer and Chair names **will be made public for papers that are accepted**. We believe disclosing the identities of Program Committee members at this final stage will strengthen community bonds between authors and their respective reviewers and chairs. Furthermore, it gives committee members a chance to be acknowledged for their high-quality work and encourages the community to see reviewing as an essential activity for the progression of science and systems.
+Along with the content of the reviews, the Reviewer and Chair names **will be made public for papers that are accepted**. We believe disclosing the identities of Program Committee members at this final stage will strengthen community bonds between authors and their respective reviewers and chairs. Furthermore, it gives committee members a chance to be acknowledged for their high-quality work and encourages the community to see reviewing as an essential activity for the progression of science and systems.
 
 ---
 
@@ -123,7 +123,7 @@ A subset of papers will be invited to the rebuttal period. A template for the re
 
 ## Review Guidelines
 
-See the [Reviewer Guidelines]({{ site.baseurl }}/information/reviewer-guidelines/).
+[Reviewer Guidelines]({{ site.baseurl }}/information/reviewer-guidelines/) have been publicly posted to the conference website.
 
 ---
 
@@ -141,7 +141,7 @@ To maintain the integrity of the review process and prevent shifting Conflicts o
 
 ## Use of AI-Generated Text
 
-The use of LLMs is permitted for both authors and reviewers. While disclosure is not mandatory, it is highly encouraged in the spirit of open methodological sharing. However, papers with “hallucinated” citations or references will be desk-rejected (automated checks will be performed to validate this). Authors are completely responsible for any text included in their submission, including ensuring that the entirety of the submission meets our standards on plagiarism and ethics, and that all results are reproducible.
+The use of LLMs is permitted for both authors and reviewers. While disclosure is not mandatory, it is highly encouraged in the spirit of open methodological sharing. However, the following practices are strictly prohibited and may result in desk rejection, paper withdrawal, or further disciplinary action: (i) papers with fabricated content (such as “hallucinated” citations, non-existent works, falsified data, or other factual fabrications), and (ii) embedding hidden or visible instructions in a manuscript including those intended to manipulate reviewers, Area Chairs, or automated reviewing tools. Authors are completely responsible for any text included in their submission, including ensuring that the entirety of the submission meets our standards on plagiarism and ethics, and that all results are reproducible.
 
 ---
 
@@ -158,6 +158,17 @@ Exceptions to this rule are:
 ## Plagiarism
 
 RSS does not tolerate plagiarism. Submitted papers are expected to contain original work executed by the authors with adequate, proper, and scholarly citations to the work of others. It is the job of the authors to clearly identify both their own contribution(s) and published results/techniques on which they depend or build. In cases of alleged plagiarism, the program chair will be guided by [Section 8.2.4 Allegations of Misconduct]({{ site.baseurl }}/docs/opsmanual.pdf) as laid out by the IEEE.
+
+---
+
+**Research Integrity and Ethics Violations** The following practices are strictly prohibited and may result in desk rejection, paper withdrawal, or further disciplinary action:
+
+- **Dual or Duplicate Submissions:** Submitting substantially overlapping work concurrently to RSS and another venue, or submitting multiple overlapping manuscripts within RSS.
+- **Plagiarism:** Appropriating another&#39;s work or recycling one&#39;s own previously published text without proper attribution.
+- **Prompt Injection:** Embedding hidden or visible instructions in a manuscript intended to manipulate reviewers, Area Chairs, or automated reviewing tools.
+- **Fabricated Content:** Including citations to non-existent works, falsified data, or other factual fabrications.
+- **Breach of Commitment:** Failure, by the time of the camera-ready upload, to make publicly available code or data when the manuscript included statements promising to do so.
+- **Causing Harm:** Manuscripts that involve human participants are expected to meet established norms (e.g., an IRB review) for ethical standards that protect the human rights, safety, and welfare of participants, including consideration of harmful surveillance or deceptive practices. Analogously, for avoidable injury to animals and/or excessive environmental damage.
 
 ---
 
