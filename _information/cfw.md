@@ -61,7 +61,10 @@ All deadlines are 23:59 Anywhere on Earth (AoE).
 
 ## How to Submit
 
-Submit one PDF per stage via **OpenReview: <mark>[link to be announced soon]</mark>**.
+Submit one PDF per stage via the following links:
+
+* Stage 1 – [Link](https://forms.gle/MeAk8eSPNwpnRtoy6)
+* Stage 2 – TBA
 
 **Stage 1 — Pre-Proposal:** use the [Pre-Proposal Template](https://docs.google.com/document/d/1qk8gJMw650De7QG5TZQ6F-yyLk-yQD4bLke6dAWtTTw/edit?tab=t.vtvjeat9an64). Include the title and track, organizers, a topic description of up to **300 words**, a brief focus/timeliness statement, intended format, requested duration and justification, and tentative invited participants where applicable. Speaker confirmation is not required at this stage.
 
