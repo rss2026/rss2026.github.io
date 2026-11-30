@@ -58,7 +58,10 @@ An individual may give invited talks or serve as a panelist at no more than two 
 
 ## 4. Preparing and Submitting Proposals
 
-Submit a single PDF at each stage using the corresponding template. The pre-proposal topic description is limited to 300 words; keep other responses concise. Submissions are made via **OpenReview: <mark>[link to be announced soon]</mark>**.
+Submit a single PDF at each stage using the corresponding template. The pre-proposal topic description is limited to 300 words; keep other responses concise. Submit one PDF per stage via the following links:
+
+* Stage 1 – [Google Forms](https://forms.gle/MeAk8eSPNwpnRtoy6)
+* Stage 2 – TBA.
 
 ### Stage 1 — Pre-Proposal: December 20, 2026
 
