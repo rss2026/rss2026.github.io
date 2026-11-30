@@ -67,3 +67,10 @@ This model allows reviewers to act as "shepherds" who actively help improve the 
 The Extended Abstract is not a position paper. A position paper typically presents a broad opinion, a future vision, or a debate about the field's direction without necessarily introducing a novel technical methodology or plans for experimental validation.
 
 In contrast, the Stage 1 submission (i.e., the Extended Abstract) is a semi-complete technical research paper. While it is shorter (5+1 pages), it must present a concrete technical problem formulation, a rigorously defined proposed methodology, clear testable hypotheses, and the specific scientific insights to be gained. Even though some experiments may be preliminary or ongoing at this stage, the submission must demonstrate actionable, technical scientific mechanics rather than just a high-level philosophical argument.
+
+## **10. How will my Extended Abstract (Stage 1 initial manuscript) be evaluated?**
+{: .h5 .text-left .faq-question}
+
+Your Stage 1 submission will be evaluated on the strength of its scientific core. Specifically, the Reviewers will evaluate the clarity of your main hypothesis and problem formulation, the rigor and feasibility of your proposed methodology, and the potential insights and impact to be gained, rather than on finished results or performance reported on benchmarks.
+
+For the complete breakdown of the evaluation criteria, scoring rubric, and what Reviewers are explicitly instructed to look for, please consult the RSS 2027 Reviewer Guidelines. Examining these guidelines before submitting is the best way to ensure your manuscript directly addresses the questions your Reviewers will be asked.
