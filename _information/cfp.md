@@ -161,7 +161,9 @@ RSS does not tolerate plagiarism. Submitted papers are expected to contain origi
 
 ---
 
-**Research Integrity and Ethics Violations** The following practices are strictly prohibited and may result in desk rejection, paper withdrawal, or further disciplinary action:
+## Research Integrity and Ethics Violations
+
+The following practices are strictly prohibited and may result in desk rejection, paper withdrawal, or further disciplinary action:
 
 - **Dual or Duplicate Submissions:** Submitting substantially overlapping work concurrently to RSS and another venue, or submitting multiple overlapping manuscripts within RSS.
 - **Plagiarism:** Appropriating another&#39;s work or recycling one&#39;s own previously published text without proper attribution.
