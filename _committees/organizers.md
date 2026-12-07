@@ -146,6 +146,23 @@ priority: 10
 
   <br>
 
+  <b>RSS Pioneers Chairs</b><br>
+  <table style="margin-left:auto;margin-right:auto;">
+    <tr>
+      <td style="width:200px;vertical-align:top;">
+        <a target="_blank" href="https://ethankgordon.com/">Ethan Gordon</a><br>
+        <i>Cornell University, USA</i><br>
+      </td>
+      <td style="width:45px;"></td>
+      <td style="width:200px;vertical-align:top;">
+        <a target="_blank" href="https://www.ias.informatik.tu-darmstadt.de/Team/CristianaMirandadeFarias">Cristiana Miranda de Farias</a><br>
+        <i>TU Darmstadt, Germany</i><br>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
   <b>Website Chairs</b><br>
   <table style="margin-left:auto;margin-right:auto;">
     <tr>
