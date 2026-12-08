@@ -25,8 +25,8 @@ priority: 9
       </td>
       <td style="width:45px;"></td>
       <td style="width:200px;vertical-align:top;">
-        <a style="display:block;" href="https://kclpure.kcl.ac.uk/portal/en/persons/shan.luo/" target="_blank">Shan Luo</a>
-        <i style="display:block;margin-top:-0.5ex;margin-bottom:1ex;">King's College London, UK</i>
+        <a style="display:block;" href="https://www.cs.ox.ac.uk/people/shan.luo/" target="_blank">Shan Luo</a>
+        <i style="display:block;margin-top:-0.5ex;margin-bottom:1ex;">University of Oxford, UK</i>
       </td>
     </tr>
     <tr>
