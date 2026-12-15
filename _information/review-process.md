@@ -3,6 +3,8 @@ layout: page
 title: On the New Review Process
 ---
 
+Hear from our Program Chair, Amanda Prorok, and Submissions Chair, Carl Henrik Ek, as they share insights into the new review process at RSS 2027 and discuss the motivations behind the changes.
+
 <div class="embed-responsive embed-responsive-16by9">
   <iframe class="embed-responsive-item"
           src="https://www.youtube.com/embed/n98qi-8YiMA"
